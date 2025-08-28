@@ -1,0 +1,70 @@
+/* Estilo general del body */
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+/* Estilo para el header */
+header {
+  background-color: #00aeff96;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+/* Estilo para la barra de navegación */
+nav {
+  text-align: center;
+  background-color: #58a7f7;
+  padding: 10px;
+}
+
+/* Estilo para los botones de navegación */
+nav button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  background-color: #ecf0f1;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Estilo para los botones al pasar el mouse */
+nav button:hover {
+  background-color: #bdc3c7;
+}
+
+/* Estilo para las secciones, ocultas por defecto */
+.section {
+  display: none;
+  padding: 20px;
+  background-color: white;
+  margin: 20px auto;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Cuando la clase 'active' es añadida, se muestra la sección */
+.section.active {
+  display: block;
+}
+
+/* Estilo para los divs dentro de las secciones con imagen de fondo */
+.section div {
+  width: 100%; /* Asegura que el div ocupe todo el ancho disponible */
+  height: 200px; /* Define una altura específica para el div */
+  background-size: cover; /* Hace que la imagen de fondo cubra todo el div */
+  background-position: center; /* Centra la imagen de fondo */
+  border-radius: 20px;
+  box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  color: white; /* El texto dentro del div se verá blanco para resaltar sobre el fondo */
+}
+.container {
+  background: url(https://images.genius.com/0e1fee9b296894a6b1f92edd608fb1d6.1000x1000x1.png) no-repeat center center fixed;
+  background-size: cover;
+}

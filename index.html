@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portafolio Personal</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Mi Portafolio Personal pretti asf</h1>
+    <p>que onda turrito bienvenido a la pagina con mas aura de tu vida</p>
+  </header>
+
+  <nav>
+    <button onclick="mostrarSeccion('sobreMi')">Sobre mí</button>
+    <button onclick="mostrarSeccion('conocimientos')">Lo que sé hacer</button>
+    <button onclick="mostrarSeccion('contacto')">Contacto</button>
+  </nav>
+  <div class="container">
+ <div style="background-image: url(https://images.genius.com/0e1fee9b296894a6b1f92edd608fb1d6.1000x1000x1.png);"
+</div>
+  <!-- SOBRE MÍ -->
+  <div id="sobreMi" class="section active">
+    <div style="background-image: url(https://plus.unsplash.com/premium_photo-1701590725721-add548ecdf61?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Zm9uZG8lMjBkZWwlMjBzaXRpbyUyMHdlYnxlbnwwfHwwfHx8MA%3D%3D);">
+      <h2>Sobre mí</h2>
+      <p>Hola soy Santino, me dicen Santi. Soy muy responsable, me gustan los gatos y la jardinería (guiño guiño 😉😉 jaja, es broma). También soy bastante chistoso y me relaciono mucho con la tecnología. Podría ser útil para eso, bro. ¡Tenganme en cuenta porque tengo estudios verificados profesionales!</p>
+    </div>
+  </div>
+
+  <!-- CONOCIMIENTOS -->
+  <div id="conocimientos" class="section">
+    <div style="background-image: url(https://plus.unsplash.com/premium_photo-1701590725721-add548ecdf61?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Zm9uZG8lMjBkZWwlMjBzaXRpbyUyMHdlYnxlbnwwfHwwfHx8MA%3D%3D);">
+      <h2>Lo que sé hacer</h2>
+      <ul>
+        <li>Desarrollo web con HTML, CSS y JavaScript</li>
+        <li>Diseño de interfaces de usuario (UI)</li>
+        <li>Trabajo en equipo y colaboración en proyectos</li>
+        <li>Manejo de herramientas como Figma, VS Code y GitHub</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- CONTACTO -->
+  <div id="contacto" class="section">
+    <div style="background-image: url(https://plus.unsplash.com/premium_photo-1701590725721-add548ecdf61?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Zm9uZG8lMjBkZWwlMjBzaXRpbyUyMHdlYnxlbnwwfHwwfHx8MA%3D%3D);">
+      <h2>Contacto</h2>
+      <ul>
+        <li>eldestripanoobs777@gmail.com</li>
+        <li>1186549368</li> 
+        <li>15-4154848743</li>
+      </ul> 
+    </div>
+  </div>
+
+
+
+  <script>
+    function mostrarSeccion(id) {
+      const secciones = document.querySelectorAll('.section');
+      secciones.forEach(seccion => seccion.classList.remove('active'));
+
+      const seccionActiva = document.getElementById(id);
+      seccionActiva.classList.add('active');
+    }
+  </script>
+</body>
+</html>
